@@ -1,4 +1,5 @@
-# bigdata2026-bridging-system-models-supplementary
+# Supplementary Material: Coding Protocol and Coded Eligibility Conditions
+
 This repository contains the supplementary material for:
 
 > N. Kitano, K. Hiramoto, and N. Koshizuka, "Bridging System Models and Citizen Needs: Extending Administrative Service Schemas with Dynamic Categories and Decision Rules," in *Proc. 2026 IEEE Int. Conf. Big Data (BigData)*, 2026.

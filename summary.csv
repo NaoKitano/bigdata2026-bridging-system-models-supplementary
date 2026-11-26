@@ -1,0 +1,49 @@
+﻿dimension,group,conditions,share_of_90,A,B,C,D,expressible_ABC,expressibility_rate
+Overall,All eligibility conditions,90,100%,10,15,16,49,41,46%
+Reference target,State,38,42%,8,8,4,18,20,53%
+Reference target,Use of administrative service systems,21,23%,0,2,0,19,2,10%
+Reference target,Event,10,11%,2,2,5,1,9,90%
+Reference target,Relationship,10,11%,0,3,0,7,3,30%
+Reference target,Attribute,8,9%,0,0,7,1,7,88%
+Reference target,Administrative judgment,3,3%,0,0,0,3,0,0%
+Reference target,Need,0,0%,0,0,0,0,0,—
+Related party (group),Applicant,42,47%,2,4,12,24,18,43%
+Related party (group),Child,13,14%,0,4,2,7,6,46%
+Related party (group),Other parent,10,11%,1,2,0,7,3,30%
+Related party (group),Household members,16,18%,7,2,2,5,11,69%
+Related party (group),Two or more parties,9,10%,0,3,0,6,3,33%
+"Related party (two or more, detail)",Applicant–Child,5,6%,0,3,0,2,3,60%
+"Related party (two or more, detail)",Child–Other parent,1,1%,0,0,0,1,0,0%
+"Related party (two or more, detail)",Child–Other parent/new spouse,1,1%,0,0,0,1,0,0%
+"Related party (two or more, detail)",Applicant–Other parent,1,1%,0,0,0,1,0,0%
+"Related party (two or more, detail)",Applicant–Other parent/Child,1,1%,0,0,0,1,0,0%
+Persons other than the applicant,Applicant only,42,47%,2,4,12,24,18,43%
+Persons other than the applicant,Involves other persons,48,53%,8,11,4,25,23,48%
+Temporality,Current,48,53%,6,3,8,31,17,35%
+Temporality,Occurred fact,4,4%,1,2,1,0,4,100%
+Temporality,Age criterion,8,9%,0,7,1,0,8,100%
+Temporality,Continuation period,3,3%,0,0,0,3,0,0%
+Temporality,Elapsed period,2,2%,0,0,2,0,2,100%
+Temporality,Previous-year criterion,8,9%,2,3,0,3,5,62%
+Temporality,Past history,9,10%,0,0,0,9,0,0%
+Temporality,Temporary present,1,1%,1,0,0,0,1,100%
+Temporality,Future plan,2,2%,0,0,2,0,2,100%
+Temporality,Future cause of loss,5,6%,0,0,2,3,2,40%
+Temporal,yes,42,47%,4,12,8,18,24,57%
+Temporal,no,48,53%,6,3,8,31,17,35%
+Service,S01 Child Rearing Allowance,21,23%,1,4,3,13,8,38%
+Service,"S02 Medical Expense Subsidy for Single-Parent Families, etc.",13,14%,0,3,3,7,6,46%
+Service,"S03 Welfare Fund Loans for Mother–Child, Father–Child, and Widow Households",6,7%,2,1,1,2,4,67%
+Service,S04 Self-Reliance Support Education and Training Benefit Program,6,7%,0,1,1,4,2,33%
+Service,S05 Advanced Vocational Training Promotion Benefit Program,8,9%,1,2,1,4,4,50%
+Service,S06 Advanced Vocational Training Promotion Fund Loan Program,1,1%,0,0,0,1,0,0%
+Service,S07 Housing Support Fund Loan for Single-Parent Families,5,6%,0,1,1,3,2,40%
+Service,S08 Support Program for Single-Parent Families to Pass the High School Equivalency Examination,6,7%,1,0,1,4,2,33%
+Service,"S12 Daily Life Support Program for Single-Parent Families, etc.",5,6%,2,0,2,1,4,80%
+Service,S13 Volunteer Learning Support Program for Single-Parent Families,1,1%,0,1,0,0,1,100%
+Service,S14 Mother–Child and Women’s Counselors / Father–Child Family Specialist Counselors,2,2%,1,0,1,0,2,100%
+Service,S15 Single-Parent Family Support Center,2,2%,1,0,0,1,1,50%
+Service,S16 Mother–Child Life Support Facility,3,3%,1,1,0,1,2,67%
+Service,S17 JR Special Commuter Pass Discount,2,2%,0,0,0,2,0,0%
+Service,"S18 Child Support Payment Securing Program for Single-Parent Families, etc.",5,6%,0,1,2,2,3,60%
+Service,S19 Sapporo City Parent–Child Contact Support Program,4,4%,0,0,0,4,0,0%

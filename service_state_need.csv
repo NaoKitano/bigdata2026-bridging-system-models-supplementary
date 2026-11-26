@@ -1,0 +1,17 @@
+﻿service_id,name_en,state_categories,need_categories,standard_state_tags,standard_need_tags_cdn,cdn_correspondence
+S01,Child Rearing Allowance,RS01,RN01,CBF_03; CBF_09; CBF_13,CDN_23,closeMatch
+S02,"Medical Expense Subsidy for Single-Parent Families, etc.",RS01,RN02,CBF_03; CBF_13,CDN_15,relatedMatch
+S03,"Welfare Fund Loans for Mother–Child, Father–Child, and Widow Households",RS01; RS04; RS11,RN03; RN04; RN06,CBF_03; CBF_06,CDN_24,exactMatch
+S04,Self-Reliance Support Education and Training Benefit Program,RS01,RN04,CBF_03,CDN_11,closeMatch
+S05,Advanced Vocational Training Promotion Benefit Program,RS01; RS07,RN04; RN05,CBF_03; CDS_29,CDN_11,closeMatch
+S06,Advanced Vocational Training Promotion Fund Loan Program,RS07; RS10,RN03; RN05,CBF_03,CDN_24,exactMatch
+S07,Housing Support Fund Loan for Single-Parent Families,RS01; RS08; RS10,RN06,CBF_03,CDN_24,exactMatch
+S08,Support Program for Single-Parent Families to Pass the High School Equivalency Examination,RS01,RN07,CBF_03,CDN_19,relatedMatch
+S12,"Daily Life Support Program for Single-Parent Families, etc.",RS01; RS04; RS09,RN08,CBF_03; CBF_07,—,none
+S13,Volunteer Learning Support Program for Single-Parent Families,RS01; RS06,RN09,CBF_03; CBF_13; CDS_27,CDN_20,relatedMatch
+S14,Mother–Child and Women’s Counselors / Father–Child Family Specialist Counselors,RS01; RS02,RN10,CBF_03,CDN_36,exactMatch
+S15,Single-Parent Family Support Center,RS01,RN10; RN11,CBF_03,CDN_09; CDN_36,closeMatch
+S16,Mother–Child Life Support Facility,RS01; RS08,RN06,CBF_03; CBF_13,CDN_05,relatedMatch
+S17,JR Special Commuter Pass Discount,RS10,RN12,CBF_03,—,none
+S18,"Child Support Payment Securing Program for Single-Parent Families, etc.",RS01; RS02,RN13,CBF_03,—,none
+S19,Sapporo City Parent–Child Contact Support Program,RS01; RS03,RN14,CBF_03,—,none

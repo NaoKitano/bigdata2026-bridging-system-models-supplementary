@@ -1,0 +1,26 @@
+﻿category_id,kind,label_en,label_ja,closest_standard,evidence_units
+RS01,State,"Single parent (with the cause as subdivisions: bereavement / divorce or separation / never married / other parent’s disability, detention, abandonment, or unknown whereabouts)",ひとり親（事由を下位区分に持つ：死別／離別／未婚／他方の親の障がい・拘禁・遺棄・生死不明）,Subdivision of CBF_03,U3–U11; U34; U63
+RS02,State,Planning to divorce (a state premised on a future event),離婚予定（将来の出来事を前提とする状態）,LS_04 (planned),U76; U85
+RS03,State,Non-resident parent (a parent who does not have custody of the child),別居親（子を監護していない親）,None,U90
+RS04,State,Recently became a single parent (a state with an elapsed period),ひとり親になって間もない（経過期間をもつ状態）,LS_04/LS_08 + elapsed period,U38; U71
+RS05,State,Child under a certain age (until the end of the fiscal year in which the child turns 18; under 20),子が一定年齢未満（18歳年度末・20歳未満）,CBF_13 + age,U0; U1; U25; U26; U41; U47
+RS06,State,"Child at a specific school stage (3rd grade of elementary school to junior high school, etc.)",子が特定の就学段階（小3〜中学生 等）,CDS_27 + school year,U74
+RS07,State,"Studying, or scheduled to study, at a training institution",養成機関で修業中・修業予定,Approx. CDS_29,U50
+RS08,State,Housing state (renting and paying rent / has lost housing),住まいの状態（賃貸で家賃を負担／住まいを失った）,CDS_01–12 (disaster only),U60; U81
+RS09,State,"Occurrence of a temporary circumstance (illness, childbirth, disaster, job hunting, weddings and funerals, etc.)",一時的事由の発生（病気・出産・災害・就職活動・冠婚葬祭 等）,"Scattered across LS, CDS, and JDN",U70
+RS10,State,"Receiving/using another administrative service system (Child Rearing Allowance, Mother–Child/Father–Child Self-Reliance Support Program, etc.)",他制度を受給・利用中（児童扶養手当、自立支援プログラム 等）,None,U43; U49; U55; U57; U59; U65; U83
+RS11,State,Job-seeking / in unstable employment,求職中・不安定就業,CBF_06 / CDS_13,U39
+RN01,Need,I want to receive living-expense benefits,生活費の給付を受けたい,CDN_23 (disaster support funds / condolence payments),
+RN02,Need,I want to reduce my medical expense burden,医療費の負担を軽くしたい,Close to CDN_15,
+RN03,Need,I want to borrow funds,資金を借りたい,CDN_24,
+RN04,Need,I want to acquire qualifications/skills,資格・技能を取得したい,Close to CDN_11,
+RN05,Need,I want support for my living costs while obtaining a qualification,資格取得期間中の生活を支えてほしい,None,
+RN06,Need,I want to secure housing / reduce my rent burden,住まいを確保したい・家賃負担を軽くしたい,"CDN_01–06 (construction, purchase, repair, and relocation only)",
+RN07,Need,I want to obtain an academic credential,学歴を取得したい,Close to CDN_19,
+RN08,Need,I want temporary help with housework and childcare,家事・育児の一時的な援助がほしい,None,
+RN09,Need,I want support for my child’s learning,子どもの学習を支援してほしい,Close to CDN_20,
+RN10,Need,I want counseling,相談したい,CDN_07/12/17/21/25/32/36,
+RN11,Need,I want employment support,就業の支援を受けたい,CDN_09,
+RN12,Need,I want to reduce my commuting costs,通勤費の負担を軽くしたい,None,
+RN13,Need,I want to secure child support payments,養育費を確保したい,None (CDN_10 “unpaid wages” is analogous),
+RN14,Need,I want support for contact between my child and the non-resident parent,別居親と子の交流を支援してほしい,None,
